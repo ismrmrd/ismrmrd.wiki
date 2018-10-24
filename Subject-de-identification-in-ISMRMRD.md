@@ -4,7 +4,7 @@ The XML schema which defines the MRD format is translated into a vendor-specific
 
 The XML and XSL files can be specified during data conversion. It is the responsibility of the user to exclude specific parameters for subject deidentification. Deidentification of the resulting MRD data sets can be confirmed by reading the header into HDFView, Python or Matlab. 
 
-Examples of subject information from three vendors can be found three vendor converters: 
+Examples can be found in three vendor converters: 
 * Siemens - https://github.com/ismrmrd/siemens_to_ismrmrd/blob/master/parameter_maps/IsmrmrdParameterMap_Siemens.xsl (in this case, the subject information section is commented out)
 * GE - https://github.com/ismrmrd/ge_to_ismrmrd/blob/master/src/config/default.xsl
 * Philips - https://github.com/ismrmrd/philips_to_ismrmrd/blob/master/IsmrmrdPhilips.xsl

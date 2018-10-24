@@ -3,7 +3,7 @@ In many cases, users may wish to de-identify raw data so that it cannot be linke
 The XML schema which defines the MRD format is translated into a vendor-specific MRD XML using a sequence specific style sheet (XSL). Either the XML or XSL files can be modified to deidentify data during conversion from vendor raw data into MRD. In other words, the Parameter Map used to convert to vendor format to MRD format controls the patient identification fields. 
 
 Here is an example of the patient fields from IsmrmrdParameterMap.xml:
-/Users/campbellae/Desktop/Screen Shot 2018-10-23 at 11.48.00 AM.png
+[/Users/campbellae/Desktop/Screen Shot 2018-10-23 at 11.48.00 AM.png]
 
 The XML and XSL files can be specified during data conversion. It is the responsibility of the user to exclude parameters for subject deidentification. Deidentification of the resulting MRD data sets can be confirmed by reading the header into HDFView, Python or Matlab. 
 
